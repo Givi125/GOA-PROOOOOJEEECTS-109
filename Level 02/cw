@@ -1,0 +1,13 @@
+name=3.5
+name_2=2
+print(name+name_2)
+print(name*name_2)
+print(name/name_2)
+print(name-name_2)
+print(name//name_2)
+
+
+Name='givi '
+Name_2='12 yr old '
+Name_3='fav color is black'
+print(Name+Name_2+Name_3)

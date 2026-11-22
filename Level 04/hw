@@ -1,0 +1,41 @@
+# 2) მომხმარებელს შემოაყვანინე სამი რიცხვი, ხოლო პროგრამამ დაბეჭდოს მათი საშუალო არითმეტიკული.
+num=float(input('enter any number:  '))
+num_2=float(input('another one: '))
+num_3=float(input('...and another one: '))
+print(float(num+num_2+num_3)/3)
+
+# 3) მომხმარებელს შემოატანინე ორი რიცხვი და დაბეჭდე მათი ჯამი.
+num=float(input('enter ANOTHER number: '))
+num_2=float(input('another please: '))
+print(float(num_2+num))
+
+#aq yvelgan float imitom davwere rom atwilad ricxvmac da mtel ricxvmac imushaos:me am geniosi.
+
+# 4) input ფუნქციის საშუალებით შემოიყვანეთ თქვენი და თქვენი ოჯახის
+#  წევრების სახელები და დაპრინტეთ ერთი დიდი წინადადება კონკატენაციის სახით.
+ 
+name=str(input('enter your dad,s name: '))
+name_2=str(input('enter your mom,s name: '))
+name_3=str(input('enter your sister,s name: '))
+name_4=str(input('enter your brother,s name: '))
+name_5=str(input('enter your name: '))
+name_27=' & '
+print(name+name_27+name_2+name_27+name_3+name_27+name_4+name_27+name_5)
+
+# 5) მომხმარებელს შემოატანინეთ მისი ქალაქის, უბნის, კორპუსის და სართულის შესახებ ინფორმაცია 
+# (რომლებიც უნდა შეინახოთ ცალ-ცალკე ცვლადებში). მაგ. city = "Tbilisi", District = "{თქვენი უბანი}" 
+# და ა.შ. საბოლოოდ print() ბრძანების საშუალებით ტერმინალში გამოიტანეთ მომხმარებლის სრული მისამართი.
+
+city=str(input('enter info about your city: '))
+District=str(input('enter info about your District: '))
+house=str(input('enter info about your house: '))
+#me kerdzoshi vcxovrob amitom ase davwere XD
+print(city+District+house)
+
+
+# 6) მომხმარებელს შემოატანინეთ ასაკი და ამოყენებითმსგავსი ფორმატის წინადადება: 
+# "You are ასაკი years old".
+age=str(input('enter your age here:  '))
+print('you are '+age+' years old')
+
+#tuff davaleba.

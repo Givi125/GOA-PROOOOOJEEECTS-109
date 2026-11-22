@@ -1,0 +1,97 @@
+# 2) კომენტარების სახით ჩამთვალეთ ყველა შედარებითი ოპერატორები
+#  და გააკეთეთ 5-5 მაგალითი თითოეულზე.
+
+# <-ნაკლებობა
+#<=-ნაკლები ან ტოლი
+#!=-უტოლობა
+#==-ტოლობა
+#>=-მეტი ან ტოლი
+#>-მეტობა
+
+print(10<2)
+print(15<20)
+print(210<233)
+print(107<21)
+print(1021<2123)
+
+print(10<=11)
+print(133<=331)
+print(123<=11325)
+print(104253<=112)
+print(11230<=1112314)
+
+print(12!=12)
+print(23!=12)
+print(1232!=12123)
+print(12455!=12455)
+print(12123135!=12495820489590485092843092840982098e905092892980890809809980809)
+
+print(10==10)
+print(1021324==10142)
+print(1033==1044)
+print(11230==1231410)
+print(1898570==123578970)
+
+print(12>=13)
+print(12314>=12345233)
+print(12234>=1323413)
+print(112342>=1234098433)
+print(191276359765329765917625379659276352>=32)
+
+
+
+
+
+# 3) კომენტარების სახით ახსენით რა არის logical operators,
+#  ჩამოწერეთ თითოეული და განმარტეთ რომელი რა დროს რა შედეგს გვიბრუნებს.
+
+#არსებობს ორი ლოგიკური ოპერატორი,ესენია and და or ლოგიკური ოპერატორები
+
+#true and true=true
+#true and false=false
+#false and true =false
+#false and false=false
+
+#true or true=true
+#true or false=true 
+#false or true=true
+#false or false=false
+
+# 4) გააკეთეთ 3-3 მაგალითი logical operator-ებზე.
+
+print(True and True)
+print(False and True)
+print(False and False)
+
+print(True or True)
+print(False or True)
+print(False or False)
+
+# 5) მომხმარებელს შემოატანინეთ რიცხვი, შეინახეთ იგი
+#  ცვლადში და შეადარეთ იგი მეტია თუ არა თქვენს მიერ წინასწარ გამზადებულ რიცხვზე.
+
+mynum=120
+yo_num=float(input('enter your number:'))
+print(str(mynum > yo_num ))
+
+# 6) მომხმარებელს შემოატანინეთ სახელი, შეინახეთ იგი 
+# ცვლადში და მკაცრად შეამოწმეთ უდრის თუ არა იგი თქვენს სახელს.
+
+yo_ugly_name=str(input('enter your name: '))
+my_ulamazesi_name='givi'
+print(yo_ugly_name == my_ulamazesi_name)
+
+# 7) მომხმარებელს შემოატანინეთ თავისი ასაკი, შეინახეთ
+#  იგი ცვლადში და შეამოწმეთ მეტია თუ არა იგი 18.
+
+yo_minor_age=float(input('enter your age: '))
+
+print(yo_minor_age>18)
+
+#es aris P.S.
+
+if yo_minor_age < 18:
+    print('you are a minorrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr')
+
+if yo_minor_age >= 18:
+    print('does your back hurt??')

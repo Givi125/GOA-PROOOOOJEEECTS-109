@@ -1,0 +1,5 @@
+name='givi '
+print(name*10)
+
+name_2='Jamelashvili'
+print(name+name_2)
