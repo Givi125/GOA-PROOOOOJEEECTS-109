@@ -109,5 +109,8 @@ num2=20
 num3=30
 num4=40
 num5=50
-print(num==num2 and num<num2)
-print(num2>=num3 or num3<=num2)
+print(num==num2 and num<num2)#false
+print(num2>=num3 or num3<=num2)#false
+print(num3!=num4 and num4<num3)#false
+print(num4>=num5 or num5!=num4)#true
+print(num5==num and num<num5)#false
